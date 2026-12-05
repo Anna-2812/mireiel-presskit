@@ -384,7 +384,7 @@ function setLang(l){
 }
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
 let start='es';
-try{start=localStorage.getItem('lang')||((navigator.language||'es').toLowerCase().startsWith('es')||(navigator.language||'').toLowerCase().startsWith('ca')?'es':'en')}catch(e){}
+try{const saved=localStorage.getItem('lang');if(saved==='en'||saved==='es')start=saved}catch(e){}
 if(location.hash==='#en')start='en';
 setLang(start);
 
