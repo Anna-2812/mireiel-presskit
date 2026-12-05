@@ -23,6 +23,7 @@ function setLang(l,save){
   document.getElementById('qrwa').src=QR[l];
   document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
   if(save)try{localStorage.setItem('lang2',l)}catch(e){}
+  document.dispatchEvent(new CustomEvent('langchange',{detail:l}));
 }
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l,true));
 let start='es';
