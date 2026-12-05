@@ -374,17 +374,17 @@ const nm=document.getElementById('name');
 nm.innerHTML=[...nm.textContent].map((c,i)=>`<span class="ch" style="animation-delay:${1.35+i*.07}s">${c}</span>`).join('');
 
 // language
-function setLang(l){
+function setLang(l,save){
   document.documentElement.lang=l;
   document.querySelectorAll('[data-'+l+']').forEach(el=>el.innerHTML=el.getAttribute('data-'+l));
   document.querySelectorAll('.wa').forEach(a=>a.href=`https://wa.me/${PHONE}?text=${encodeURIComponent(MSG[l])}`);
   document.getElementById('qrwa').src=QR[l];
   document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
-  try{localStorage.setItem('lang',l)}catch(e){}
+  if(save)try{localStorage.setItem('lang2',l)}catch(e){}
 }
-document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l));
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dataset.l,true));
 let start='es';
-try{const saved=localStorage.getItem('lang');if(saved==='en'||saved==='es')start=saved}catch(e){}
+try{const saved=localStorage.getItem('lang2');if(saved==='en'||saved==='es')start=saved}catch(e){}
 if(location.hash==='#en')start='en';
 setLang(start);
 
