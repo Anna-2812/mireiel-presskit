@@ -156,14 +156,14 @@ section.s{padding:clamp(80px,11vw,140px) 0 0}
 .v:before{content:"";position:absolute;inset:0;background:radial-gradient(380px circle at var(--mx,50%) var(--my,0%),rgba(255,62,165,.13),transparent 45%);opacity:0;transition:opacity .4s}
 .v:hover{transform:translateY(-3px);box-shadow:0 0 0 1px rgba(255,62,165,.6),0 0 0 4px #000,0 0 0 5px rgba(255,62,165,.25)}
 .v:hover:before{opacity:1}
-.v .lbl{color:var(--pink);display:block;margin-bottom:14px;position:relative}
+.v .lbl{color:var(--pink);display:block;margin-bottom:14px;position:relative;padding-right:62px}
 .v ul{list-style:none;position:relative}
 .v li{color:#fff;font-weight:400;font-size:17px;line-height:1.75}
 .v li i{font-style:normal;color:var(--mute);font-weight:300;font-size:14px}
 .v .num{position:absolute;right:20px;top:10px;font-family:BSD;font-weight:800;font-size:64px;color:transparent;-webkit-text-stroke:1px rgba(207,208,214,.18);line-height:1}
-.v.wide{grid-column:1/-1}.v.wide ul{display:flex;flex-wrap:wrap;gap:0 34px}
+.v.wide{grid-column:span 2}.v.wide ul{display:flex;flex-wrap:wrap;gap:0 34px}
 @media(max-width:900px){.venues{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){.venues{grid-template-columns:1fr}}
+@media(max-width:600px){.venues{grid-template-columns:1fr}.v.wide{grid-column:auto}}
 
 /* music */
 .music{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,80px)}
@@ -258,7 +258,7 @@ footer .lbl{font-size:10px}
 <div class="stats">
   <div class="stat rv"><b><span class="cnt" data-to="8.8" data-dec="1">0</span><i>K</i></b><span class="lbl" data-es="Seguidores Instagram" data-en="Instagram followers">Seguidores Instagram</span></div>
   <div class="stat rv" style="--d:.1s"><b><span class="cnt" data-to="17">0</span><i>+</i></b><span class="lbl" data-es="Salas &amp; clubs" data-en="Venues &amp; clubs">Salas &amp; clubs</span></div>
-  <div class="stat rv" style="--d:.2s"><b><span class="cnt" data-to="6">0</span></b><span class="lbl" data-es="Zonas de España" data-en="Regions in Spain">Zonas de España</span></div>
+  <div class="stat rv" style="--d:.2s"><b><span class="cnt" data-to="7">0</span></b><span class="lbl" data-es="Zonas de España" data-en="Regions in Spain">Zonas de España</span></div>
   <div class="stat rv" style="--d:.3s"><b>80<i>–</i>140</b><span class="lbl" data-es="Rango BPM" data-en="BPM range">Rango BPM</span></div>
 </div>
 
@@ -290,7 +290,8 @@ footer .lbl{font-size:10px}
     <div class="v rv"><span class="num">04</span><span class="lbl">Costa Tropical · Granada</span><ul><li>Papaya Beach Club</li><li>Bambú Beach Club</li><li>Arena Tropical</li></ul></div>
     <div class="v rv" style="--d:.08s"><span class="num">05</span><span class="lbl" data-es="Cataluña" data-en="Catalonia">Cataluña</span><ul><li>Discoteca Collins <i>· Lleida</i></li><li><i data-es="En colaboración con empresa de eventos en Cataluña" data-en="In partnership with an events company in Catalonia">En colaboración con empresa de eventos en Cataluña</i></li></ul></div>
     <div class="v rv" style="--d:.16s"><span class="num">06</span><span class="lbl">Jaén</span><ul><li data-es="Festival <i>· Jaén</i>" data-en="Festival <i>· Jaén</i>">Festival <i>· Jaén</i></li></ul></div>
-    <div class="v rv wide"><span class="num">07</span><span class="lbl" data-es="Otros formatos" data-en="Other formats">Otros formatos</span><ul><li data-es="Ferias y festivales" data-en="Fairs &amp; festivals">Ferias y festivales</li><li data-es="Eventos al aire libre" data-en="Outdoor events">Eventos al aire libre</li><li data-es="Eventos privados" data-en="Private events">Eventos privados</li></ul></div>
+    <div class="v rv"><span class="num">07</span><span class="lbl">Almería</span><ul><li>Feria de Chirivel <i>· Almería</i></li></ul></div>
+    <div class="v rv wide" style="--d:.08s"><span class="num">08</span><span class="lbl" data-es="Otros formatos" data-en="Other formats">Otros formatos</span><ul><li data-es="Ferias y festivales" data-en="Fairs &amp; festivals">Ferias y festivales</li><li data-es="Eventos al aire libre" data-en="Outdoor events">Eventos al aire libre</li><li data-es="Eventos privados" data-en="Private events">Eventos privados</li></ul></div>
   </div>
 </div></section>
 
