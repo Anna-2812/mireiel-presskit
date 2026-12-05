@@ -6,6 +6,9 @@ Every push to `main` is published automatically by Netlify.
 **Each publish uses 15 of the monthly Netlify credits (300/month on the free plan)**,
 so group several changes into one push.
 
+Test first on the `preview` branch (free): https://preview--mireiel.netlify.app
+When it looks good, merge `preview` into `main` to publish.
+
 ## Where things are
 
 | What you want to change | File |
