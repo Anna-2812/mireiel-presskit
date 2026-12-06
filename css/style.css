@@ -238,3 +238,20 @@ footer .lbl{font-size:10px}
 .zchips button{background:none;border:0;color:#ddd;font:400 11px Jost;letter-spacing:.14em;text-transform:uppercase;padding:8px 13px;border-radius:99px;box-shadow:var(--dbl);cursor:pointer;transition:.3s}
 .zchips button.on{background:var(--pink);color:#fff;box-shadow:0 0 0 1px var(--pink),0 0 0 4px #000,0 0 0 5px rgba(255,62,165,.45)}
 @media(max-width:860px){.mapwrap{grid-template-columns:1fr}.mapinfo ul{min-height:0}}
+
+/* vinyl */
+.hcard .fr{position:relative;z-index:1}
+.vinyl{position:absolute;z-index:0;width:260px;height:260px;left:-195px;bottom:40px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;animation:vIn 1.4s 2.6s cubic-bezier(.2,.8,.2,1) both}
+.vinyl:active{cursor:grabbing}
+@keyframes vIn{from{transform:translateX(120px) rotate(-30deg);opacity:0}to{transform:none;opacity:1}}
+.disc{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,transparent 0 31%,rgba(255,62,165,.55) 31.3% 31.9%,transparent 32.2%),repeating-radial-gradient(circle,#0b0b0d 0 1.2px,#151518 1.2px 2.6px);box-shadow:0 0 0 1px var(--line2),0 0 0 6px #000,0 0 0 7px var(--line),0 30px 60px -20px rgba(0,0,0,.9);will-change:transform}
+.disc .lab{position:absolute;left:50%;top:50%;width:38%;height:38%;transform:translate(-50%,-50%);border-radius:50%;background:#000;display:grid;place-items:center;box-shadow:inset 0 0 0 1px var(--line2)}
+.disc .lab img{width:82%;height:auto;pointer-events:none}
+.disc .lab:after{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:#1b1b1f;box-shadow:inset 0 0 0 1px var(--line2)}
+.vinyl .shine{position:absolute;inset:0;border-radius:50%;pointer-events:none;background:conic-gradient(from 20deg,transparent 0deg,rgba(255,255,255,.13) 25deg,transparent 55deg,transparent 180deg,rgba(255,255,255,.10) 205deg,transparent 235deg);mix-blend-mode:screen}
+.vhint{position:absolute;left:32%;top:-30px;transform:translateX(-50%);font:500 10px Jost;letter-spacing:.24em;text-transform:uppercase;color:var(--pink);white-space:nowrap;transition:opacity .5s;animation:hintb 1.8s ease-in-out infinite}
+.vhint:before{content:"↻ "}
+.vinyl.used .vhint{opacity:0}
+@keyframes hintb{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-4px)}}
+@media(max-width:1100px){.vinyl{width:210px;height:210px;left:-150px}}
+@media(max-width:900px){.vinyl{z-index:2;width:136px;height:136px;left:auto;right:-8px;bottom:-46px}.vhint{left:50%;top:auto;bottom:-24px}}
