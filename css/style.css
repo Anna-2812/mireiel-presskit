@@ -188,7 +188,7 @@ section.s{padding:clamp(80px,11vw,140px) 0 0}
 .contact .lbl{display:block;font-size:10px;margin-bottom:6px;color:var(--mute)}
 .contact .val{font-family:BSD;font-weight:800;font-size:clamp(32px,3.4vw,46px);letter-spacing:.02em;color:var(--ivory);transition:color .3s}
 .contact a:hover .val{color:var(--pink)}
-@media(max-width:860px){footer{padding:36px var(--pad);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line)}
+footer{padding:36px var(--pad);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line)}
 footer img{width:64px;height:64px}
 footer .lbl{font-size:10px}
 
