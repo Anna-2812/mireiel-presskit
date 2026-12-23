@@ -188,12 +188,7 @@ section.s{padding:clamp(80px,11vw,140px) 0 0}
 .contact .lbl{display:block;font-size:10px;margin-bottom:6px;color:var(--mute)}
 .contact .val{font-family:BSD;font-weight:800;font-size:clamp(32px,3.4vw,46px);letter-spacing:.02em;color:var(--ivory);transition:color .3s}
 .contact a:hover .val{color:var(--pink)}
-.qrs{display:flex;gap:18px;justify-content:center;margin-top:40px}
-.qrs figure{background:#fff;padding:8px 8px 5px;border-radius:10px;box-shadow:0 0 0 4px #000,0 0 0 5px var(--line2)}
-.qrs img{width:96px;height:96px}
-.qrs figcaption{font:500 9px Jost;letter-spacing:.2em;color:#000;text-transform:uppercase;margin-top:3px;text-align:center}
-@media(max-width:860px){.qrs{display:none}}
-footer{padding:36px var(--pad);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line)}
+@media(max-width:860px){footer{padding:36px var(--pad);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line)}
 footer img{width:64px;height:64px}
 footer .lbl{font-size:10px}
 
