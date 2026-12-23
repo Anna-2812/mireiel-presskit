@@ -2,6 +2,7 @@ const PHONE="34661877230";
 const MSG={
  es:"¡Hola Mireiel! 👋 He visto tu press kit y me gustaría consultar tu disponibilidad para un evento.\n\n📅 Fecha: \n📍 Lugar / sala: \n🎉 Tipo de evento: \n⏱️ Horario: \n\n¡Gracias!",
  en:"Hi Mireiel! 👋 I saw your press kit and I'd like to check your availability for an event.\n\n📅 Date: \n📍 Venue / city: \n🎉 Type of event: \n⏱️ Set time: \n\nThanks!"};
+const PDF={es:"DJ-Mireiel-Press-Kit-ES.pdf",en:"DJ-Mireiel-Press-Kit-EN.pdf"};
 const QR={es:"img/qr-whatsapp-es.svg",en:"img/qr-whatsapp-en.svg"};
 const VENUES=["Lemmon Marbella","Mantra Marbella","Bésame Marbella","KOA Marbella","Atrévete","Clocktower","Coltán","Boat Parties","Legend","Khimera","Taboa","Discoteca Nogal","Babel","Camden","Kasanegra","Chimenea Discoteca","Papaya Beach Club","Bambú Beach Club","Arena Tropical","Discoteca Collins"];
 
@@ -21,6 +22,7 @@ function setLang(l,save){
   document.querySelectorAll('[data-'+l+']').forEach(el=>el.innerHTML=el.getAttribute('data-'+l));
   document.querySelectorAll('.wa').forEach(a=>a.href=`https://wa.me/${PHONE}?text=${encodeURIComponent(MSG[l])}`);
   document.getElementById('qrwa').src=QR[l];
+  document.querySelectorAll('.pdf').forEach(a=>a.href=PDF[l]);
   document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
   if(save)try{localStorage.setItem('lang2',l)}catch(e){}
   document.dispatchEvent(new CustomEvent('langchange',{detail:l}));
