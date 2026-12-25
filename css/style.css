@@ -234,9 +234,5 @@ footer .lbl{font-size:10px}
 /* Instagram reels */
 .rgrid{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:780px;margin:0 auto}
 @media(max-width:640px){.rgrid{grid-template-columns:1fr}}
-.rc .vid{aspect-ratio:9/15;display:grid;place-items:center;background:radial-gradient(circle at 50% 40%,#1a0a14,#000 70%)}
-.rc .vid:after{display:none}
-.rc .rlogo{position:absolute;left:50%;top:38%;width:46%;transform:translate(-50%,-50%);opacity:.9}
-.rc .play{top:72%}
-.rc .vid:hover .play{transform:translate(-50%,-50%) scale(1.08)}
+.rc .vid{aspect-ratio:3/5;background-size:cover;background-position:center top}
 .rc iframe{background:#000}
