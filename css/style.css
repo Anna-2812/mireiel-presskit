@@ -236,3 +236,15 @@ footer .lbl{font-size:10px}
 @media(max-width:640px){.rgrid{grid-template-columns:1fr}}
 .rc .vid{aspect-ratio:3/5;background-size:cover;background-position:center top}
 .rc iframe{background:#000}
+
+/* Material de prensa */
+.pbar{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;margin-bottom:30px}
+.pbar .sfilt{margin:0}
+.pgrid{columns:4 220px;column-gap:16px}
+.pgrid .ph{position:relative;display:block;margin:0 0 16px;break-inside:avoid;border-radius:10px;overflow:hidden;box-shadow:var(--dbl);background:#050505}
+.pgrid .ph img{display:block;width:100%;height:auto;transition:transform .5s}
+.pgrid .ph:hover img{transform:scale(1.03)}
+.pgrid .ph span{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.85));font:400 11px Jost;letter-spacing:.16em;text-transform:uppercase;color:#fff;opacity:0;transition:opacity .3s}
+.pgrid .ph:hover span,.pgrid .ph:focus-visible span{opacity:1}
+@media(hover:none){.pgrid .ph span{opacity:1}}
+@media(max-width:640px){.pgrid{columns:2 140px;column-gap:10px}.pgrid .ph{margin-bottom:10px}}
