@@ -248,3 +248,7 @@ footer .lbl{font-size:10px}
 .pgrid .ph:hover span,.pgrid .ph:focus-visible span{opacity:1}
 @media(hover:none){.pgrid .ph span{opacity:1}}
 @media(max-width:640px){.pgrid{columns:2 140px;column-gap:10px}.pgrid .ph{margin-bottom:10px}}
+
+/* Vídeo resumen (YouTube Short, vertical) */
+.vshort{max-width:340px;margin:0 auto;aspect-ratio:9/16;border-radius:12px;overflow:hidden;box-shadow:var(--dbl);background:#000}
+.vshort iframe{width:100%;height:100%;border:0;display:block}
