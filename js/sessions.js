@@ -36,7 +36,7 @@ function render(){
       <div class="meta"><span>${t(s.ideal)}</span><a href="https://youtu.be/${s.id}" target="_blank" rel="noopener">YouTube ↗</a></div></div></article>`).join('');
   grid.querySelectorAll('.vid').forEach(v=>v.onclick=()=>{
     if(v.querySelector('iframe'))return;
-    v.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.id}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="YouTube"></iframe>`;
+    v.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${v.dataset.id}?autoplay=1&playsinline=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="YouTube"></iframe>`;
     v.style.cursor='default';
   });
   apply();
