@@ -26,11 +26,8 @@ function render(){
     <div class="bd"><div class="tg">${r.tags[l].map(x=>`<span>${x}</span>`).join('')}</div>
       <h3>${r.title[l]}</h3><p>${r.text[l]}</p>
       <div class="meta"><span></span><a href="https://www.instagram.com/reel/${r.id}/" target="_blank" rel="noopener">${l==='es'?'Ver en Instagram':'View on Instagram'} ↗</a></div></div></article>`).join('');
-  grid.querySelectorAll('.vid').forEach(v=>v.onclick=()=>{
-    if(v.querySelector('iframe'))return;
-    v.innerHTML=`<iframe src="https://www.instagram.com/reel/${v.dataset.id}/embed" allow="autoplay; encrypted-media; fullscreen" allowfullscreen loading="lazy" title="Instagram"></iframe>`;
-    v.style.cursor='default';
-  });
+  /* Instagram no deja reproducir reels dentro de otras webs sin un segundo toque: la portada abre el reel directamente */
+  grid.querySelectorAll('.vid').forEach(v=>v.onclick=()=>window.open('https://www.instagram.com/reel/'+v.dataset.id+'/','_blank','noopener'));
 }
 render();
 document.addEventListener('langchange',render);
